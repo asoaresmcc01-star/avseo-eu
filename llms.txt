@@ -1,0 +1,23 @@
+# Avséo
+
+> Avséo is a construction progress tracking app created by Antonio Soares, a French project manager and site coordinator (OPC). It runs on iPhone, Android and in the browser, in French, English, Portuguese and Spanish.
+
+## What Avséo does
+- Record the percentage complete of each task from a phone, on site.
+- Planned progress computed from the schedule dates, shown as a "ghost" so the gap is visible at once.
+- Daily PDF report with indicators, late tasks and a Gantt chart with a dated progress line, sent by email.
+- Corrective action plan for delays: cause, responsibility, recovery lever, owner, due date, followed visit after visit.
+- Daily workforce per trade, with a trend curve.
+- Teamwork: a Lead imports the schedule and Operators record their trades, synced on the same project.
+- Linked to MS Project and Excel: import the existing schedule and send progress back.
+
+## Who it is for
+Site coordinators, project managers, construction managers, architects and contractors.
+
+## Offer
+1-month free trial, then €9.99 excl. VAT per month. Request a trial at https://avseo.eu/#essai
+
+## Links
+- English website: https://avseo.eu/
+- French website: https://avseo.fr/
+- Contact: contact@avseo.fr
